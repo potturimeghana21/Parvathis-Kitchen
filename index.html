@@ -1,0 +1,1014 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parvathis Kitchen - Authentic Home-Style Andhra & Telangana Cuisine</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Noto+Sans+Telugu:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.6;
+            color: #2c1810;
+            background: linear-gradient(135deg, #fff8e7 0%, #ffe5d4 100%);
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: 
+                radial-gradient(circle at 20% 50%, rgba(139, 21, 56, 0.03) 0%, transparent 50%),
+                radial-gradient(circle at 80% 80%, rgba(217, 119, 6, 0.03) 0%, transparent 50%),
+                radial-gradient(circle at 40% 20%, rgba(255, 215, 0, 0.02) 0%, transparent 50%);
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        /* Header */
+        header {
+            background: linear-gradient(135deg, #8b1538 0%, #a02040 100%);
+            color: #fff;
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 15px rgba(139, 21, 56, 0.3);
+            border-bottom: 3px solid #ffd700;
+        }
+
+        header::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 2px;
+            background: repeating-linear-gradient(90deg, 
+                #ffd700 0px, #ffd700 10px, 
+                #d97706 10px, #d97706 20px,
+                #8b1538 20px, #8b1538 30px);
+        }
+
+        nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: #ffd700;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #8b1538 0%, #d97706 50%, #8b1538 100%);
+            padding: 4rem 2rem;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: 
+                repeating-linear-gradient(45deg, transparent, transparent 10px, rgba(255, 255, 255, 0.05) 10px, rgba(255, 255, 255, 0.05) 20px),
+                repeating-linear-gradient(-45deg, transparent, transparent 10px, rgba(255, 255, 255, 0.05) 10px, rgba(255, 255, 255, 0.05) 20px);
+            opacity: 0.3;
+        }
+
+        .hero-content {
+            max-width: 900px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+
+        .restaurant-name {
+            font-size: 3.5rem;
+            font-weight: 700;
+            color: #fff;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+
+        .telugu-headline {
+            font-family: 'Noto Sans Telugu', sans-serif;
+            font-size: 1.8rem;
+            color: #ffd700;
+            margin-bottom: 1rem;
+            font-weight: 600;
+            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+        }
+
+        .tagline {
+            font-size: 1.3rem;
+            color: #fff;
+            margin-bottom: 2rem;
+            font-weight: 300;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 1.5rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 1rem 2.5rem;
+            font-size: 1.1rem;
+            font-weight: 600;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .btn-primary {
+            background: #ffd700;
+            color: #8b1538;
+        }
+
+        .btn-primary:hover {
+            background: #ffed4e;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(255, 215, 0, 0.4);
+        }
+
+        .btn-secondary {
+            background: #fff;
+            color: #8b1538;
+        }
+
+        .btn-secondary:hover {
+            background: #f0f0f0;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(255, 255, 255, 0.4);
+        }
+
+        /* Section Styling */
+        section {
+            padding: 4rem 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            font-size: 2.5rem;
+            text-align: center;
+            margin-bottom: 3rem;
+            color: #8b1538;
+            position: relative;
+            padding: 0 3rem 1rem;
+        }
+
+        .section-title::before {
+            content: '✦';
+            position: absolute;
+            top: 50%;
+            left: calc(50% - 100px);
+            transform: translateY(-50%);
+            color: #d97706;
+            font-size: 1.5rem;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 4px;
+            background: linear-gradient(90deg, #8b1538, #d97706, #ffd700);
+            border-radius: 2px;
+        }
+
+        .section-title .decorative-star {
+            display: inline-block;
+            color: #d97706;
+            font-size: 1.5rem;
+            margin: 0 0.5rem;
+        }
+
+        /* About Section */
+        .about {
+            background: #fff;
+            border-radius: 20px;
+            padding: 3rem;
+            margin: 2rem auto;
+            box-shadow: 0 8px 30px rgba(139, 21, 56, 0.15);
+            border: 3px solid #ffe5d4;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .about::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: repeating-linear-gradient(45deg, 
+                transparent, transparent 20px, 
+                rgba(217, 119, 6, 0.03) 20px, rgba(217, 119, 6, 0.03) 40px);
+            pointer-events: none;
+        }
+
+        .about p {
+            position: relative;
+            z-index: 1;
+        }
+
+        .about p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: #4a4a4a;
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        /* Menu Section */
+        .menu {
+            background: #fff8e7;
+        }
+
+        .menu-category {
+            margin-bottom: 4rem;
+        }
+
+        .category-title {
+            font-size: 2rem;
+            color: #8b1538;
+            margin-bottom: 2rem;
+            text-align: center;
+            padding: 1.5rem;
+            background: linear-gradient(135deg, #ffe5d4 0%, #fff8e7 100%);
+            border-radius: 15px;
+            border: 3px solid #d97706;
+            position: relative;
+            box-shadow: 0 4px 15px rgba(217, 119, 6, 0.2);
+        }
+
+        .category-title::before,
+        .category-title::after {
+            content: '◆';
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            color: #8b1538;
+            font-size: 1.2rem;
+        }
+
+        .category-title::before {
+            left: 1rem;
+        }
+
+        .category-title::after {
+            right: 1rem;
+        }
+
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .menu-card {
+            background: #fff;
+            border-radius: 15px;
+            padding: 0;
+            box-shadow: 0 4px 15px rgba(139, 21, 56, 0.1);
+            transition: all 0.3s ease;
+            border: 2px solid #ffe5d4;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .menu-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, #8b1538, #d97706, #ffd700);
+        }
+
+        .menu-card::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 2px;
+            background: repeating-linear-gradient(90deg, 
+                #8b1538 0px, #8b1538 5px,
+                transparent 5px, transparent 10px);
+            opacity: 0.3;
+        }
+
+        .menu-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(139, 21, 56, 0.2);
+            border-color: #d97706;
+        }
+
+        .dish-image {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            background: linear-gradient(135deg, #ffe5d4 0%, #fff8e7 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #8b1538;
+            font-size: 0.9rem;
+            border-bottom: 2px solid #ffe5d4;
+        }
+
+        .dish-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .dish-content {
+            padding: 1.5rem;
+        }
+
+        .dish-name {
+            font-size: 1.4rem;
+            font-weight: 600;
+            color: #8b1538;
+            margin-bottom: 0.5rem;
+        }
+
+        .dish-description {
+            font-size: 0.95rem;
+            color: #666;
+            margin-bottom: 1rem;
+            line-height: 1.5;
+        }
+
+        .dish-price {
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: #d97706;
+        }
+
+        /* Contact Section */
+        .contact {
+            background: linear-gradient(135deg, #8b1538 0%, #a02040 100%);
+            color: #fff;
+            border-radius: 20px;
+            padding: 3rem;
+            margin: 2rem auto;
+            box-shadow: 0 8px 30px rgba(139, 21, 56, 0.3);
+        }
+
+        .contact-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .contact-item {
+            text-align: center;
+        }
+
+        .contact-item h3 {
+            font-size: 1.3rem;
+            margin-bottom: 0.5rem;
+            color: #ffd700;
+        }
+
+        .contact-item p {
+            font-size: 1.1rem;
+            line-height: 1.6;
+        }
+
+        .contact-buttons {
+            display: flex;
+            gap: 1.5rem;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 2rem;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            margin-top: 1.5rem;
+        }
+
+        .social-link {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.2);
+            color: #fff;
+            text-decoration: none;
+            font-size: 1.5rem;
+            transition: all 0.3s ease;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .social-link:hover {
+            background: #fff;
+            color: #8b1538;
+            transform: translateY(-3px) scale(1.1);
+            box-shadow: 0 4px 15px rgba(255, 255, 255, 0.3);
+        }
+
+        /* Customer Videos Section */
+        .videos-section {
+            background: #fff8e7;
+            padding: 4rem 2rem;
+        }
+
+        .videos-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .video-card {
+            background: #fff;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(139, 21, 56, 0.1);
+            transition: all 0.3s ease;
+            border: 2px solid #ffe5d4;
+            position: relative;
+        }
+
+        .video-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, #8b1538, #d97706, #ffd700);
+        }
+
+        .video-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(139, 21, 56, 0.2);
+        }
+
+        .video-wrapper {
+            position: relative;
+            width: 100%;
+            padding-bottom: 56.25%;
+            background: linear-gradient(135deg, #ffe5d4 0%, #fff8e7 100%);
+            overflow: hidden;
+        }
+
+        .video-wrapper video,
+        .video-wrapper iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        .video-placeholder {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            color: #8b1538;
+            font-size: 1rem;
+            text-align: center;
+            padding: 1rem;
+        }
+
+        .video-placeholder::before {
+            content: '▶';
+            font-size: 3rem;
+            margin-bottom: 0.5rem;
+            color: #d97706;
+        }
+
+        .btn-contact {
+            padding: 1rem 2rem;
+            font-size: 1.1rem;
+            font-weight: 600;
+            border: 2px solid #fff;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+            background: transparent;
+            color: #fff;
+        }
+
+        .btn-contact:hover {
+            background: #fff;
+            color: #8b1538;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(255, 255, 255, 0.3);
+        }
+
+        /* Footer */
+        footer {
+            background: linear-gradient(135deg, #2c1810 0%, #1a0f08 100%);
+            color: #fff;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 3rem;
+            position: relative;
+            border-top: 3px solid #ffd700;
+        }
+
+        footer::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 2px;
+            background: repeating-linear-gradient(90deg, 
+                #ffd700 0px, #ffd700 10px, 
+                #d97706 10px, #d97706 20px,
+                #8b1538 20px, #8b1538 30px);
+        }
+
+        .footer-social {
+            margin-top: 1rem;
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+        }
+
+        .footer-social a {
+            color: #fff;
+            font-size: 1.5rem;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .footer-social a:hover {
+            color: #ffd700;
+            transform: scale(1.2);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .restaurant-name {
+                font-size: 2.5rem;
+            }
+
+            .telugu-headline {
+                font-size: 1.4rem;
+            }
+
+            .tagline {
+                font-size: 1.1rem;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+
+            .nav-links {
+                flex-direction: column;
+                gap: 1rem;
+                width: 100%;
+                margin-top: 1rem;
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .btn {
+                width: 100%;
+                max-width: 300px;
+            }
+
+            .menu-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-content {
+                grid-template-columns: 1fr;
+            }
+
+            .videos-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .restaurant-name {
+                font-size: 2rem;
+            }
+
+            .telugu-headline {
+                font-size: 1.2rem;
+            }
+
+            section {
+                padding: 2rem 1rem;
+            }
+
+            .about, .contact {
+                padding: 2rem 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav>
+            <div class="logo">Parvathis Kitchen</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#videos">Moments</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1 class="restaurant-name">Parvathis Kitchen</h1>
+            <p class="telugu-headline">పార్వతీ'స్ కిచెన్ – మన ఇల్లు రుచులు, మనసు నిండే వంటలు</p>
+            <p class="tagline">Authentic home-style Andhra & Telangana flavours made with love.</p>
+            <div class="hero-buttons">
+                <a href="#menu" class="btn btn-primary">View Menu</a>
+                <a href="tel:+91-XXXXXXXXXX" class="btn btn-secondary">Call to Order</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2 class="section-title"><span class="decorative-star">✦</span>Our Story<span class="decorative-star">✦</span></h2>
+        <div class="about">
+            <p>
+                Welcome to Parvathis Kitchen, a family-run culinary haven where tradition meets love. 
+                Our kitchen is built on the foundation of generations-old recipes passed down through 
+                our family. With over 100 varieties of authentic Andhra and Telangana dishes, every 
+                meal is prepared fresh daily with the same care and warmth that grandmother Parvathi 
+                brings to her own home cooking. We believe that food should not just nourish the body, 
+                but also fill the heart with memories of home. Each dish tells a story, each spice 
+                carries a legacy, and every meal is served with the genuine love that only a family 
+                kitchen can offer.
+            </p>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu" id="menu">
+        <h2 class="section-title"><span class="decorative-star">✦</span>Our Menu<span class="decorative-star">✦</span></h2>
+
+        <!-- Veg Specials -->
+        <div class="menu-category">
+            <h3 class="category-title">Veg Specials</h3>
+            <div class="menu-grid">
+                <div class="menu-card">
+                    <div class="dish-image">
+                        <img src="https://via.placeholder.com/400x200/8b1538/ffffff?text=Gutti+Vankaya+Kura" alt="Gutti Vankaya Kura">
+                    </div>
+                    <div class="dish-content">
+                        <div class="dish-name">Gutti Vankaya Kura</div>
+                        <div class="dish-description">Stuffed brinjal cooked in traditional Andhra style with aromatic spices</div>
+                        <div class="dish-price">₹180</div>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <div class="dish-image">
+                        <img src="https://via.placeholder.com/400x200/d97706/ffffff?text=Bendakaya+Pulusu" alt="Bendakaya Pulusu">
+                    </div>
+                    <div class="dish-content">
+                        <div class="dish-name">Bendakaya Pulusu</div>
+                        <div class="dish-description">Okra in tangy tamarind curry, a classic Telangana comfort dish</div>
+                        <div class="dish-price">₹160</div>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <div class="dish-image">
+                        <img src="https://via.placeholder.com/400x200/ffd700/8b1538?text=Aloo+Gobi+Masala" alt="Aloo Gobi Masala">
+                    </div>
+                    <div class="dish-content">
+                        <div class="dish-name">Aloo Gobi Masala</div>
+                        <div class="dish-description">Potato and cauliflower cooked with onions, tomatoes, and spices</div>
+                        <div class="dish-price">₹170</div>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <div class="dish-image">
+                        <img src="https://via.placeholder.com/400x200/8b1538/ffffff?text=Tomato+Pappu" alt="Tomato Pappu">
+                    </div>
+                    <div class="dish-content">
+                        <div class="dish-name">Tomato Pappu</div>
+                        <div class="dish-description">Traditional dal with tomatoes, tempered with mustard and curry leaves</div>
+                        <div class="dish-price">₹140</div>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <div class="dish-image">
+                        <img src="https://via.placeholder.com/400x200/d97706/ffffff?text=Mirchi+Ka+Salan" alt="Mirchi Ka Salan">
+                    </div>
+                    <div class="dish-content">
+                        <div class="dish-name">Mirchi Ka Salan</div>
+                        <div class="dish-description">Spicy green chilies in rich peanut and sesame gravy</div>
+                        <div class="dish-price">₹150</div>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <div class="dish-image">
+                        <img src="https://via.placeholder.com/400x200/ffd700/8b1538?text=Baingan+Bharta" alt="Baingan Bharta">
+                    </div>
+                    <div class="dish-content">
+                        <div class="dish-name">Baingan Bharta</div>
+                        <div class="dish-description">Roasted eggplant mashed and cooked with onions and spices</div>
+                        <div class="dish-price">₹165</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Non-Veg Specials -->
+        <div class="menu-category">
+            <h3 class="category-title">Non-Veg Specials</h3>
+            <div class="menu-grid">
+                <div class="menu-card">
+                    <div class="dish-image">
+                        <img src="https://via.placeholder.com/400x200/8b1538/ffffff?text=Chicken+Curry" alt="Chicken Curry">
+                    </div>
+                    <div class="dish-content">
+                        <div class="dish-name">Chicken Curry</div>
+                        <div class="dish-description">Tender chicken pieces in rich, spicy Andhra-style curry</div>
+                        <div class="dish-price">₹280</div>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <div class="dish-image">
+                        <img src="https://via.placeholder.com/400x200/d97706/ffffff?text=Mutton+Korma" alt="Mutton Korma">
+                    </div>
+                    <div class="dish-content">
+                        <div class="dish-name">Mutton Korma</div>
+                        <div class="dish-description">Slow-cooked mutton in creamy, aromatic gravy with whole spices</div>
+                        <div class="dish-price">₹350</div>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <div class="dish-image">
+                        <img src="https://via.placeholder.com/400x200/ffd700/8b1538?text=Fish+Curry" alt="Fish Curry">
+                    </div>
+                    <div class="dish-content">
+                        <div class="dish-name">Fish Curry</div>
+                        <div class="dish-description">Fresh fish cooked in tangy tamarind and coconut gravy</div>
+                        <div class="dish-price">₹300</div>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <div class="dish-image">
+                        <img src="https://via.placeholder.com/400x200/8b1538/ffffff?text=Prawns+Fry" alt="Prawns Fry">
+                    </div>
+                    <div class="dish-content">
+                        <div class="dish-name">Prawns Fry</div>
+                        <div class="dish-description">Crispy fried prawns marinated in traditional spices</div>
+                        <div class="dish-price">₹320</div>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <div class="dish-image">
+                        <img src="https://via.placeholder.com/400x200/d97706/ffffff?text=Chicken+65" alt="Chicken 65">
+                    </div>
+                    <div class="dish-content">
+                        <div class="dish-name">Chicken 65</div>
+                        <div class="dish-description">Spicy deep-fried chicken chunks, a popular Andhra specialty</div>
+                        <div class="dish-price">₹260</div>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <div class="dish-image">
+                        <img src="https://via.placeholder.com/400x200/ffd700/8b1538?text=Egg+Curry" alt="Egg Curry">
+                    </div>
+                    <div class="dish-content">
+                        <div class="dish-name">Egg Curry</div>
+                        <div class="dish-description">Hard-boiled eggs in flavorful onion-tomato gravy</div>
+                        <div class="dish-price">₹180</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Biryanis & Pulaos -->
+        <div class="menu-category">
+            <h3 class="category-title">Biryanis & Pulaos</h3>
+            <div class="menu-grid">
+                <div class="menu-card">
+                    <div class="dish-image">
+                        <img src="https://via.placeholder.com/400x200/8b1538/ffffff?text=Chicken+Biryani" alt="Chicken Biryani">
+                    </div>
+                    <div class="dish-content">
+                        <div class="dish-name">Chicken Biryani</div>
+                        <div class="dish-description">Fragrant basmati rice layered with spiced chicken and fried onions</div>
+                        <div class="dish-price">₹250</div>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <div class="dish-image">
+                        <img src="https://via.placeholder.com/400x200/d97706/ffffff?text=Mutton+Biryani" alt="Mutton Biryani">
+                    </div>
+                    <div class="dish-content">
+                        <div class="dish-name">Mutton Biryani</div>
+                        <div class="dish-description">Traditional dum biryani with tender mutton pieces and aromatic rice</div>
+                        <div class="dish-price">₹320</div>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <div class="dish-image">
+                        <img src="https://via.placeholder.com/400x200/ffd700/8b1538?text=Veg+Biryani" alt="Veg Biryani">
+                    </div>
+                    <div class="dish-content">
+                        <div class="dish-name">Veg Biryani</div>
+                        <div class="dish-description">Mixed vegetables cooked with basmati rice and biryani spices</div>
+                        <div class="dish-price">₹180</div>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <div class="dish-image">
+                        <img src="https://via.placeholder.com/400x200/8b1538/ffffff?text=Egg+Biryani" alt="Egg Biryani">
+                    </div>
+                    <div class="dish-content">
+                        <div class="dish-name">Egg Biryani</div>
+                        <div class="dish-description">Boiled eggs with fragrant basmati rice and special biryani masala</div>
+                        <div class="dish-price">₹200</div>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <div class="dish-image">
+                        <img src="https://via.placeholder.com/400x200/d97706/ffffff?text=Chicken+Pulao" alt="Chicken Pulao">
+                    </div>
+                    <div class="dish-content">
+                        <div class="dish-name">Chicken Pulao</div>
+                        <div class="dish-description">Light and flavorful chicken pulao with whole spices</div>
+                        <div class="dish-price">₹220</div>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <div class="dish-image">
+                        <img src="https://via.placeholder.com/400x200/ffd700/8b1538?text=Veg+Pulao" alt="Veg Pulao">
+                    </div>
+                    <div class="dish-content">
+                        <div class="dish-name">Veg Pulao</div>
+                        <div class="dish-description">Mixed vegetables cooked with basmati rice and mild spices</div>
+                        <div class="dish-price">₹160</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Customer Videos Section -->
+    <section class="videos-section" id="videos">
+        <h2 class="section-title"><span class="decorative-star">✦</span>Customer Moments<span class="decorative-star">✦</span></h2>
+        <div class="videos-grid">
+            <div class="video-card">
+                <div class="video-wrapper">
+                    <div class="video-placeholder">
+                        Customer enjoying our delicious biryani
+                        <br><small>Replace with your video</small>
+                    </div>
+                    <!-- Replace the div above with: <video src="your-video.mp4" controls></video> or <iframe src="your-youtube-embed-url"></iframe> -->
+                </div>
+            </div>
+            <div class="video-card">
+                <div class="video-wrapper">
+                    <div class="video-placeholder">
+                        Happy family sharing a meal
+                        <br><small>Replace with your video</small>
+                    </div>
+                    <!-- Replace the div above with: <video src="your-video.mp4" controls></video> or <iframe src="your-youtube-embed-url"></iframe> -->
+                </div>
+            </div>
+            <div class="video-card">
+                <div class="video-wrapper">
+                    <div class="video-placeholder">
+                        Customer review and experience
+                        <br><small>Replace with your video</small>
+                    </div>
+                    <!-- Replace the div above with: <video src="your-video.mp4" controls></video> or <iframe src="your-youtube-embed-url"></iframe> -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2 class="section-title"><span class="decorative-star">✦</span>Visit Us<span class="decorative-star">✦</span></h2>
+        <div class="contact">
+            <div class="contact-content">
+                <div class="contact-item">
+                    <h3>Phone</h3>
+                    <p>+91-XXXXXXXXXX</p>
+                </div>
+                <div class="contact-item">
+                    <h3>Address</h3>
+                    <p>Full address of Parvathis Kitchen, City, State, India</p>
+                </div>
+                <div class="contact-item">
+                    <h3>Follow Us</h3>
+                    <p>@your_instagram_handle</p>
+                </div>
+            </div>
+            <div class="contact-buttons">
+                <a href="tel:+91-XXXXXXXXXX" class="btn-contact">Call Now</a>
+                <a href="https://wa.me/91XXXXXXXXXX" class="btn-contact">WhatsApp Order</a>
+            </div>
+            <div class="social-links">
+                <a href="#" class="social-link" aria-label="Instagram" onclick="return false;">📷</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2024 Parvathis Kitchen. Made with ❤️ and traditional recipes.</p>
+        <div class="footer-social">
+            <a href="#" aria-label="Instagram" onclick="return false;">📷 Instagram</a>
+        </div>
+    </footer>
+</body>
+</html>
